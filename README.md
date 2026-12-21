@@ -216,3 +216,8 @@ Source code is MIT licensed. Weights, tokenizers and voice assets retain their u
 and access conditions. The published model is derived from
 [`kyutai/pocket-tts`](https://huggingface.co/kyutai/pocket-tts), is marked CC BY 4.0, and includes
 the required upstream attribution and responsible-use notice in its model card.
+
+## Author
+
+- **X (Twitter)**: [@vanchYe](https://x.com/vanchYe) — Mac Local AI / Apple Silicon MLX benchmarks & ports
+- **GitHub**: [vanch007](https://github.com/vanch007)
